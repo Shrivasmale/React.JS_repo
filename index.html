@@ -1,48 +1,55 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <title>Student Registration Form</title>
+    <title>Animated Registration Form</title>
     <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
 </head>
 
 <body>
 
+<div class="background">
+    <div class="circle"></div>
+    <div class="circle"></div>
+</div>
+
 <div class="container">
-    <h2>Student Registration Form</h2>
+
+    <h2>Register Here</h2>
 
     <form>
 
-        <label>Full Name</label>
-        <input type="text" placeholder="Enter your name">
+        <div class="input-box">
+            <i class="fa fa-user"></i>
+            <input type="text" required>
+            <label>Full Name</label>
+        </div>
 
-        <label>Email</label>
-        <input type="email" placeholder="Enter your email">
+        <div class="input-box">
+            <i class="fa fa-envelope"></i>
+            <input type="email" required>
+            <label>Email</label>
+        </div>
 
-        <label>Password</label>
-        <input type="password" placeholder="Enter password">
+        <div class="input-box">
+            <i class="fa fa-lock"></i>
+            <input type="password" required>
+            <label>Password</label>
+        </div>
 
-        <label>Gender</label>
-        <input type="radio" name="gender"> Male
-        <input type="radio" name="gender"> Female
-
-        <label>Skills</label>
-        <input type="checkbox"> HTML
-        <input type="checkbox"> CSS
-        <input type="checkbox"> JavaScript
-
-        <label>Country</label>
-        <select>
-            <option>India</option>
-            <option>USA</option>
-            <option>UK</option>
-        </select>
-
-        <label>Message</label>
-        <textarea placeholder="Enter message"></textarea>
+        <div class="gender">
+            <label>Gender</label>
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female
+        </div>
 
         <button type="submit">Submit</button>
 
     </form>
+
 </div>
 
 </body>

@@ -1,41 +1,122 @@
-body{
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
     font-family: Arial;
-    background-color: blanchedalmond;
 }
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(120deg,#1e3c72,#2a5298);
+}
+
+/* floating background circles */
+
+.background .circle{
+    position:absolute;
+    width:200px;
+    height:200px;
+    background:rgba(255,255,255,0.1);
+    border-radius:50%;
+    animation: float 6s infinite alternate;
+}
+
+.background .circle:nth-child(1){
+    top:10%;
+    left:20%;
+}
+
+.background .circle:nth-child(2){
+    bottom:10%;
+    right:20%;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(0px);
+    }
+    to{
+        transform:translateY(40px);
+    }
+}
+
+/* glass form */
 
 .container{
-    width: 400px;
-    margin: auto;
-    background: rgb(46, 43, 43);
-    padding: 20px;
-    border-radius: 10px;
+    width:350px;
+    padding:40px;
+    backdrop-filter:blur(10px);
+    background:rgba(255,255,255,0.1);
+    border-radius:15px;
+    box-shadow:0 0 20px rgba(0,0,0,0.3);
+    color:white;
 }
 
-h2{
-    text-align: center;
+.container h2{
+    text-align:center;
+    margin-bottom:30px;
 }
 
-label{
-    display: block;
-    margin-top: 10px;
+/* input style */
+
+.input-box{
+    position:relative;
+    margin-bottom:25px;
 }
 
-input, select, textarea{
-    width: 100%;
-    padding: 8px;
-    margin-top: 5px;
+.input-box input{
+    width:100%;
+    padding:10px 10px 10px 35px;
+    background:transparent;
+    border:none;
+    border-bottom:2px solid white;
+    color:white;
+    outline:none;
 }
+
+.input-box label{
+    position:absolute;
+    left:35px;
+    top:10px;
+    transition:0.3s;
+}
+
+.input-box input:focus ~ label,
+.input-box input:valid ~ label{
+    top:-10px;
+    font-size:12px;
+}
+
+.input-box i{
+    position:absolute;
+    top:10px;
+    left:0;
+}
+
+/* gender */
+
+.gender{
+    margin-bottom:20px;
+}
+
+/* button */
 
 button{
-    margin-top: 15px;
-    width: 100%;
-    padding: 10px;
-    background: blue;
-    color: white;
-    border: none;
-    border-radius: 5px;
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:25px;
+    background:white;
+    color:#2a5298;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
 }
 
 button:hover{
-    background: darkblue;
+    transform:scale(1.05);
+    background:#f1f1f1;
 }
